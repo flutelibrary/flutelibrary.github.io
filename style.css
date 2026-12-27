@@ -2105,5 +2105,5 @@ body:not(.home-page) .genre-list .song-item span { font-size: 0.9rem; }
 /* 基本情報：PC3列・スマホ2列 */
 body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 640px) {
-    body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(2, 1fr); }
+    body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
 }
