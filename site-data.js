@@ -3,6 +3,7 @@
 // ページを追加したら、ここに1件追加してください。
 window.FLUTE_LIBRARY_DATA = {
   composers: [
+    { name: "ミシェル・ブラヴェ", nameEn: "Michel Blavet", kana: "ぶらゔぇ", era: "baroque", eraLabel: "バロック", years: "1700–1768", link: "composers/blavet.html" },
     { name: "ヨハン・ゼバスティアン・バッハ", nameEn: "Johann Sebastian Bach", kana: "ばっは", era: "baroque", eraLabel: "バロック", years: "1685–1750", link: "composers/bach-js.html" },
     { name: "ゲオルク・フリードリヒ・ヘンデル", nameEn: "Georg Friedrich Händel", kana: "へんでる", era: "baroque", eraLabel: "バロック", years: "1685–1759", link: "composers/handel.html" },
     { name: "ゲオルク・フィリップ・テレマン", nameEn: "Georg Philipp Telemann", kana: "てれまん", era: "baroque", eraLabel: "バロック", years: "1681–1767", link: "composers/telemann.html" },
@@ -55,6 +56,8 @@ window.FLUTE_LIBRARY_DATA = {
 
   ],
   works: [
+    { title: "フルート・ソナタ ニ短調 Op.2-2「ラ・ヴィブレ」", composer: "ミシェル・ブラヴェ", kana: "ふるーとそなた らゔぃぶれ", era: "baroque", eraLabel: "バロック", link: "works/blavet_sonata_op2_no2_page.html", step: "今日の小さな一歩（5分）：冒頭のAndanteを、歌うようにゆっくり1フレーズだけ吹いてみましょう。", genres: ["sonata","piano"], aliases: "Blavet La Vibray ブラヴェ" },
+    { title: "無伴奏フルートのためのパルティータ イ短調 BWV1013", composer: "ヨハン・ゼバスティアン・バッハ", kana: "むばんそうふるーとのためのぱるてぃーた", era: "baroque", eraLabel: "バロック", link: "works/bach_partita_bwv1013_page.html", step: "今日の小さな一歩（5分）：サラバンドの冒頭を、ゆっくり音の響きを確かめながら吹いてみましょう。", genres: ["solo-etude"], aliases: "Bach Partita BWV1013 バッハ パルティータ" },
     { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", step: "今日の小さな一歩（5分）：緩徐楽章を1つ選んで、装飾を1か所だけ足して吹いてみましょう。", genres: ["sonata"], aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
     { title: "6つのソナタ Op.2 第1巻 TWV 40:101, 102, 104", composer: "ゲオルク・フィリップ・テレマン", kana: "むっつのそなた", era: "baroque", eraLabel: "バロック", link: "works/telemann_sonatas_page.html", step: "今日の小さな一歩（5分）：第1番の冒頭を、録音の片パートに合わせて吹いてみましょう。", genres: ["duo", "sonata"], aliases: ["テレマン ソナタ", "Telemann Sonatas Op.2"] },
     { title: "6つのソナタ Op.2 第2巻 TWV 40:103, 105, 106", composer: "ゲオルク・フィリップ・テレマン", kana: "むっつのそなた", era: "baroque", eraLabel: "バロック", link: "works/telemann_sonatas_vol2_page.html", step: "今日の小さな一歩（5分）：ホ長調の冒頭を、参考音源の片パートに合わせて吹いてみましょう。", genres: ["duo", "sonata"], aliases: ["テレマン ソナタ 第2巻", "Telemann Sonatas Op.2 Vol.2"] },
