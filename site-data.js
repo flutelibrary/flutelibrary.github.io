@@ -149,5 +149,6 @@ window.FLUTE_LIBRARY_DATA = {
     { id: "impressionist", label: "近代", description: "ドビュッシーに代表される色彩の音楽" },
     { id: "modern", label: "20世紀", description: "近代フルート奏法の確立期" },
     { id: "contemporary", label: "現代", description: "今を生きる作曲家の作品" }
+    { title: "メンデルスゾーンとラハナーの主題による3つの二重奏曲 Op.33", composer: "テオバルト・ベーム", kana: "めんでるすぞーんとらなー", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_duos_op33_page.html", step: "今日の小さな一歩（5分）：第1曲の冒頭旋律を、歌うように吹いてみましょう。", genres: ["duo", "piano"], aliases: ["Trois Duos de Mendelssohn et Lachner", "ベーム 二重奏"] },
   ]
 };
