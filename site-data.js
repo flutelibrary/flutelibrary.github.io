@@ -53,7 +53,8 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ジュリオ・カッチーニ", nameEn: "Giulio Caccini", kana: "かっちーに", era: "baroque", eraLabel: "バロック", years: "1551–1618", link: "composers/caccini.html" },
     { name: "カミーユ・サン＝サーンス", nameEn: "Camille Saint-Saëns", kana: "さんさーんす", era: "impressionist", eraLabel: "近代", years: "1835–1921", link: "composers/saint_saens.html" },
     { name: "小倉大志", nameEn: "Taishi Ogura", kana: "おぐらたいし", era: "contemporary", eraLabel: "現代", years: "現代", link: "composers/ogura_taishi.html" },
-    { name: "ジョルジュ・エネスコ", nameEn: "Georges Enesco", kana: "えねすこ", era: "impressionist", eraLabel: "近代", years: "1881–1955", link: "composers/enesco.html" }
+    { name: "ジョルジュ・エネスコ", nameEn: "Georges Enesco", kana: "えねすこ", era: "impressionist", eraLabel: "近代", years: "1881–1955", link: "composers/enesco.html" },
+    { name: "久石譲", nameEn: "Joe Hisaishi", kana: "ひさいしじょう", era: "contemporary", eraLabel: "現代", years: "1950–", link: "composers/hisaishi_joe.html" }
 
   ],
   works: [
@@ -70,6 +71,7 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ハンガリー小二重奏曲 Op.36", composer: "フランツ・ドップラー", kana: "はんがりーしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_hongrois36_page.html", step: "今日の小さな一歩（5分）：速い部分の主題を、足で拍を取りながらゆっくり吹いてみましょう。", genres: ["duo", "piano"], aliases: ["Duettino hongrois Op.36"] },
     { title: "アメリカ小二重奏曲 Op.37", composer: "フランツ・ドップラー", kana: "あめりかしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_americain37_page.html", step: "今日の小さな一歩（5分）：《ヤンキー・ドゥードゥル》の旋律を、足で拍を取りながら明るく吹いてみましょう。", genres: ["duo", "piano"], aliases: ["Duettino américain Op.37", "Duettino americain", "ドップラー アメリカ"] },
     { title: "ハンガリー田園幻想曲（ファンタジー）Op.26", composer: "フランツ・ドップラー", kana: "はんがりーでんえんげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_hungarian_fantasy_page.html", step: "今日の小さな一歩（5分）：序奏の旋律を、ピアノの動画に合わせて1回通してみましょう。", genres: ["piano"], aliases: ["Hungarian Pastoral Fantasy", "Fantaisie pastorale hongroise"] },
+    { title: "ハンガリーの主題による幻想曲（ファンタジー）Op.35", composer: "フランツ・ドップラー＆カール・ドップラー", kana: "はんがりーのしゅだいによるげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_fantaisie_motifs_hongrois_op35_page.html", step: "今日の小さな一歩（5分）：歌う旋律の冒頭を、息の流れを意識してゆっくり歌うように吹いてみましょう。", genres: ["duo", "piano"], aliases: ["Fantaisie sur des motifs hongrois Op.35", "Fantaisie sur des motifs hongroises", "Hungarian Fantasy Op.35", "ドップラー ハンガリー 主題"] },
     { title: "バラード Op.288", composer: "カール・ライネッケ", kana: "ばらーど", era: "romantic", eraLabel: "ロマン派", link: "works/Reinecke_balad288_page.html", step: "今日の小さな一歩（5分）：冒頭の旋律を、歌詞があるつもりでハミングしてから吹いてみましょう。", genres: ["piano"], aliases: ["Reinecke Ballade Op.288", "ライネッケ バラード"] },
     { title: "フルート・ソナタ「水の精（ウンディーネ）」Op.167", composer: "カール・ライネッケ", kana: "ふるーとそなた みずのせい うんでぃーね らいねっけ", era: "romantic", eraLabel: "ロマン派", link: "works/reinecke_undine_op167_page.html", step: "今日の小さな一歩（5分）：第3楽章の冒頭を、長い息で歌うようにゆっくり5分。", genres: ["sonata", "piano"], aliases: ["ウンディーネ", "水の精", "ライネッケ ウンディーネ", "Sonata Undine Op.167", "Reinecke Undine"] },
     { title: "朝〜《ペール・ギュント》組曲より", composer: "エドヴァルド・グリーグ", kana: "あさ", era: "romantic", eraLabel: "ロマン派", link: "works/grieg_morning_page.html", step: "今日の小さな一歩（5分）：冒頭フレーズを、息をたっぷり使ってレガートで吹いてみましょう。", genres: ["orchestra"], aliases: ["グリーグ 朝", "Morning Mood", "Peer Gynt"] },
@@ -129,7 +131,9 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "アヴェ・マリア", composer: "ジュリオ・カッチーニ", kana: "あゔぇまりあ かっちーに", era: "baroque", eraLabel: "バロック", link: "works/caccini_ave_maria_page.html", step: "今日の小さな一歩（5分）：冒頭の旋律を、息継ぎの位置を決めてゆっくり5分。", genres: ["piano"], aliases: ["カッチーニ アヴェ・マリア", "Ave Maria", "Caccini Ave Maria", "ヴァヴィロフ", "上野星矢"] },
     { title: "ロマンス Op.37", composer: "カミーユ・サン＝サーンス", kana: "ろまんす さんさーんす", era: "impressionist", eraLabel: "近代", link: "works/saint_saens_romance_op37_page.html", step: "今日の小さな一歩（5分）：冒頭の旋律を、息をたっぷり使ってゆっくり5分。", genres: ["piano", "orchestra"], aliases: ["サン＝サーンス ロマンス", "Romance Op.37", "Saint-Saens Romance"] },
     { title: "カンタービレとプレスト", composer: "ジョルジュ・エネスコ", kana: "かんたーびれとぷれすと えねすこ", era: "impressionist", eraLabel: "近代", link: "works/enesco_cantabile_presto_page.html", step: "今日の小さな一歩（5分）：カンタービレの冒頭を、歌うつもりでゆっくり5分。", genres: ["piano"], aliases: ["エネスコ カンタービレ", "Cantabile et Presto", "Enesco Cantabile"] },
-    { title: "フルート協奏曲 ニ長調 Op.283", composer: "カール・ライネッケ", kana: "ふるーときょうそうきょく にちょうちょう らいねっけ", era: "romantic", eraLabel: "ロマン派", link: "works/reinecke_flute_concerto_op283_page.html", step: "今日の小さな一歩（5分）：第2楽章の冒頭を、哀歌を歌うつもりでゆっくり5分。", genres: ["concerto", "orchestra"], aliases: ["ライネッケ フルート協奏曲", "ライネッケ 協奏曲 Op.283", "Reinecke Flute Concerto Op.283", "Reinecke Op.283"] }
+    { title: "フルート協奏曲 ニ長調 Op.283", composer: "カール・ライネッケ", kana: "ふるーときょうそうきょく にちょうちょう らいねっけ", era: "romantic", eraLabel: "ロマン派", link: "works/reinecke_flute_concerto_op283_page.html", step: "今日の小さな一歩（5分）：第2楽章の冒頭を、哀歌を歌うつもりでゆっくり5分。", genres: ["concerto", "orchestra"], aliases: ["ライネッケ フルート協奏曲", "ライネッケ 協奏曲 Op.283", "Reinecke Flute Concerto Op.283", "Reinecke Op.283"] },
+    { title: "メンデルスゾーンとラハナーの主題による3つの二重奏曲 Op.33", composer: "テオバルト・ベーム", kana: "めんでるすぞーんとらなー", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_duos_op33_page.html", step: "今日の小さな一歩（5分）：第1曲の冒頭旋律を、歌うように吹いてみましょう。", genres: ["duo", "piano"], aliases: ["Trois Duos de Mendelssohn et Lachner", "ベーム 二重奏"] },
+    { title: "「帰る日」〜《千と千尋の神隠し》より", composer: "久石譲", kana: "かえるひ せんとちひろのかみかくし ひさいしじょう", era: "contemporary", eraLabel: "現代", link: "works/hisaishi_kaeru_hi_page.html", step: "今日の小さな一歩（5分）：後半の旋律を、息継ぎの位置を決めてゆっくり5分。", genres: ["piano", "orchestra"], aliases: ["帰る日", "千と千尋の神隠し", "久石譲 帰る日", "The Return", "Kaeru Hi", "Spirited Away"] }
 
   ],
   genres: [
@@ -149,6 +153,5 @@ window.FLUTE_LIBRARY_DATA = {
     { id: "impressionist", label: "近代", description: "ドビュッシーに代表される色彩の音楽" },
     { id: "modern", label: "20世紀", description: "近代フルート奏法の確立期" },
     { id: "contemporary", label: "現代", description: "今を生きる作曲家の作品" }
-    { title: "メンデルスゾーンとラハナーの主題による3つの二重奏曲 Op.33", composer: "テオバルト・ベーム", kana: "めんでるすぞーんとらなー", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_duos_op33_page.html", step: "今日の小さな一歩（5分）：第1曲の冒頭旋律を、歌うように吹いてみましょう。", genres: ["duo", "piano"], aliases: ["Trois Duos de Mendelssohn et Lachner", "ベーム 二重奏"] },
   ]
 };
