@@ -52,10 +52,12 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "フランツ・イグナーツ・ダンツィ", nameEn: "Franz Ignaz Danzi", kana: "だんつぃ", era: "classical", eraLabel: "古典派", years: "1763–1826", link: "composers/danzi.html" },
     { name: "ジュリオ・カッチーニ", nameEn: "Giulio Caccini", kana: "かっちーに", era: "baroque", eraLabel: "バロック", years: "1551–1618", link: "composers/caccini.html" },
     { name: "カミーユ・サン＝サーンス", nameEn: "Camille Saint-Saëns", kana: "さんさーんす", era: "impressionist", eraLabel: "近代", years: "1835–1921", link: "composers/saint_saens.html" },
+    { name: "小倉大志", nameEn: "Taishi Ogura", kana: "おぐらたいし", era: "contemporary", eraLabel: "現代", years: "現代", link: "composers/ogura_taishi.html" },
     { name: "ジョルジュ・エネスコ", nameEn: "Georges Enesco", kana: "えねすこ", era: "impressionist", eraLabel: "近代", years: "1881–1955", link: "composers/enesco.html" }
 
   ],
   works: [
+    { title: "星降る丘", composer: "小倉大志", kana: "ほしふるおか おぐらたいし", era: "contemporary", eraLabel: "現代", link: "works/ogura_hoshifuru_oka_page.html", step: "今日の小さな一歩（5分）：冒頭の主題を、息を長く使ってゆっくり5分。", genres: ["piano"], aliases: ["小倉大志 星降る丘", "星を掴みに出かけた音楽家たち", "上野星矢", "旭井翔一"] },
     { title: "フルート・ソナタ ニ短調 Op.2-2「ラ・ヴィブレ」", composer: "ミシェル・ブラヴェ", kana: "ふるーとそなた らゔぃぶれ", era: "baroque", eraLabel: "バロック", link: "works/blavet_sonata_op2_no2_page.html", step: "今日の小さな一歩（5分）：冒頭のAndanteを、歌うようにゆっくり1フレーズだけ吹いてみましょう。", genres: ["sonata","piano"], aliases: "Blavet La Vibray ブラヴェ" },
     { title: "無伴奏フルートのためのパルティータ イ短調 BWV1013", composer: "ヨハン・ゼバスティアン・バッハ", kana: "むばんそうふるーとのためのぱるてぃーた", era: "baroque", eraLabel: "バロック", link: "works/bach_partita_bwv1013_page.html", step: "今日の小さな一歩（5分）：サラバンドの冒頭を、ゆっくり音の響きを確かめながら吹いてみましょう。", genres: ["solo-etude"], aliases: "Bach Partita BWV1013 バッハ パルティータ" },
     { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", step: "今日の小さな一歩（5分）：緩徐楽章を1つ選んで、装飾を1か所だけ足して吹いてみましょう。", genres: ["sonata"], aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
