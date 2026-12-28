@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>曲一覧 | Flute Library</title>
-  <meta name="description" content="フルート作品88曲の一覧。協奏曲、ソナタ、教本（エチュード）など、作曲家・時代つきで探せます。">
+  <meta name="description" content="フルート作品88曲の一覧。難易度・演奏会向け・演奏時間・編成・時代・練習目的から探せます。">
   <link rel="canonical" href="https://flutelibrary.github.io/works/song_list_page.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Flute Library">
   <meta property="og:title" content="曲一覧 | Flute Library">
-  <meta property="og:description" content="フルート作品88曲の一覧。協奏曲、ソナタ、教本（エチュード）など、作曲家・時代つきで探せます。">
+  <meta property="og:description" content="フルート作品88曲の一覧。難易度・演奏会向け・演奏時間・編成・時代・練習目的から探せます。">
   <meta property="og:url" content="https://flutelibrary.github.io/works/song_list_page.html">
   <meta property="og:image" content="https://flutelibrary.github.io/Flute.png">
   <meta name="twitter:card" content="summary">
@@ -161,8 +161,9 @@
 <body class="theme-cute">
 
 <header>
-  <h1>曲名一覧</h1>
-  <p>フルートのレパートリー曲</p>
+  <h1>曲から探す</h1>
+  <p>難易度・時間・編成・練習目的でフルート作品をチェック</p>
+  <p class="genre-hint">♪ 条件を選ぶと、下に作品一覧が表示されます ↓</p>
 </header>
 
 <div class="controls">
@@ -170,7 +171,7 @@
   <input type="text" id="searchBox" placeholder="曲名で検索..." aria-label="曲名で検索">
 
   <select id="eraFilter" aria-label="時代から探す">
-    <option value="all">時代：すべて</option>
+    <option value="all">作曲年代検索：バロック・古典派・ロマン派など</option>
     <option value="baroque">バロック</option>
     <option value="classical">古典派</option>
     <option value="romantic">ロマン派</option>
@@ -180,28 +181,48 @@
   </select>
 
   <select id="difficultyFilter" aria-label="難易度から探す">
-    <option value="all">難易度から探す</option>
+    <option value="all">難易度別検索：自分のレベルに合う曲</option>
     <option value="初級">初級</option>
     <option value="中級">中級</option>
     <option value="上級">上級</option>
   </select>
 
   <select id="durationFilter" aria-label="時間から探す">
-    <option value="all">時間から探す</option>
+    <option value="all">演奏時間検索：5分・10分・15分など</option>
     <option value="le5">〜5分</option>
     <option value="5to10">5〜10分</option>
-    <option value="10to20">10〜20分</option>
+    <option value="10to15">10〜15分</option>
+    <option value="15to20">15〜20分</option>
     <option value="gt20">20分〜</option>
     <option value="none">時間の目安なし（教本など）</option>
   </select>
 
+  <select id="venueFilter" aria-label="演奏会向け検索">
+    <option value="all">演奏会向け検索：発表会・コンクール向け</option>
+    <option value="recital">発表会向け</option>
+    <option value="competition">コンクール向け</option>
+  </select>
+  <select id="formationFilter" aria-label="編成別検索">
+    <option value="all">編成別検索：ソロ・二重奏・三重奏など</option>
+    <option value="solo">フルートソロ（無伴奏）</option>
+    <option value="piano">フルートとピアノ</option>
+    <option value="duo">フルート二重奏</option>
+    <option value="duo-piano">フルート二重奏とピアノ</option>
+    <option value="trio">フルート三重奏</option>
+    <option value="quartet">フルート四重奏</option>
+    <option value="ensemble">フルートアンサンブル</option>
+    <option value="orchestra">管弦楽（協奏曲・管弦楽曲）</option>
+  </select>
+  <select id="practiceFilter" aria-label="練習目的別検索">
+    <option value="all">練習目的別検索：タンギング・音色・高音域など</option>
+  </select>
   <p class="list-count" id="resultCount" aria-live="polite"></p>
 </div>
 
 <div class="list" id="songList"></div>
 
 
-<script src="../site-data.js?v=20261228a"></script>
+<script src="../site-data.js?v=20261229a"></script>
 <script>
 // 曲データは site-data.js で一元管理しています
 const songs = window.FLUTE_LIBRARY_DATA.works;
@@ -210,6 +231,10 @@ const searchBox = document.getElementById("searchBox");
 const eraFilter = document.getElementById("eraFilter");
 const difficultyFilter = document.getElementById("difficultyFilter");
 const durationFilter = document.getElementById("durationFilter");
+const venueFilter = document.getElementById("venueFilter");
+const formationFilter = document.getElementById("formationFilter");
+const practiceFilter = document.getElementById("practiceFilter");
+[...new Set(songs.flatMap(song => song.practice || []))].sort((a,b)=>a.localeCompare(b,"ja")).forEach(p=>practiceFilter.add(new Option(p,p)));
 const resultCount = document.getElementById("resultCount");
 function matchesDuration(song, range) {
   const d = song.durationMin;
@@ -218,7 +243,8 @@ function matchesDuration(song, range) {
   if (d == null) return false;
   if (range === "le5") return d <= 5;
   if (range === "5to10") return d > 5 && d <= 10;
-  if (range === "10to20") return d > 10 && d <= 20;
+  if (range === "10to15") return d > 10 && d <= 15;
+  if (range === "15to20") return d > 15 && d <= 20;
   if (range === "gt20") return d > 20;
   return true;
 }
@@ -227,10 +253,16 @@ function renderList() {
   const era = eraFilter.value;
   const difficulty = difficultyFilter.value;
   const duration = durationFilter.value;
+  const venue = venueFilter.value;
+  const formation = formationFilter.value;
+  const practice = practiceFilter.value;
   let filtered = songs.filter(song =>
     (era === "all" || song.era === era) &&
     (difficulty === "all" || (song.difficulty || "").includes(difficulty)) &&
     matchesDuration(song, duration) &&
+    (venue === "all" || (song.venue || []).includes(venue)) &&
+    (formation === "all" || (song.formation || []).includes(formation)) &&
+    (practice === "all" || (song.practice || []).includes(practice)) &&
     (song.title.toLowerCase().includes(keyword) ||
      song.composer.toLowerCase().includes(keyword) ||
      song.kana.includes(keyword) ||
@@ -248,11 +280,14 @@ searchBox.addEventListener("input", renderList);
 eraFilter.addEventListener("change", renderList);
 difficultyFilter.addEventListener("change", renderList);
 durationFilter.addEventListener("change", renderList);
+venueFilter.addEventListener("change", renderList);
+formationFilter.addEventListener("change", renderList);
+practiceFilter.addEventListener("change", renderList);
 renderList();
 </script>
 
 
 <!-- dictionary-nav -->
-<nav class="dictionary-nav" aria-label="関連ページ"><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../genre_list_page.html">ジャンルから探す</a><a href="../index.html">トップ</a></nav>
+<nav class="dictionary-nav" aria-label="関連ページ"><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../index.html">トップ</a></nav>
 </body>
 </html>
