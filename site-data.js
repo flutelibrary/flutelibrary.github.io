@@ -56,6 +56,7 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ジョルジュ・エネスコ", nameEn: "Georges Enesco", kana: "えねすこ", era: "impressionist", eraLabel: "近代", years: "1881–1955", link: "composers/enesco.html" },
     { name: "久石譲", nameEn: "Joe Hisaishi", kana: "ひさいしじょう", era: "contemporary", eraLabel: "現代", years: "1950–", link: "composers/hisaishi_joe.html" },
     { name: "モーリス・ラヴェル", nameEn: "Maurice Ravel", kana: "らゔぇる", era: "impressionist", eraLabel: "近代", years: "1875–1937", link: "composers/ravel.html" },
+    { name: "フランク・マルタン", nameEn: "Frank Martin", kana: "まるたん", era: "modern", eraLabel: "20世紀", years: "1890–1974", link: "composers/martin_frank.html" },
     { name: "ルイ・ガンヌ", nameEn: "Louis Ganne", kana: "がんぬ", era: "impressionist", eraLabel: "近代", years: "1862–1923", link: "composers/ganne.html" },
   ],
   works: [
@@ -145,6 +146,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "アンダンテ・カンタービレ Op.27（『アルプスの思い出』より）", composer: "テオバルト・ベーム", kana: "あんだんてかんたーびれ", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_andante_cantabile_op27_page.html", step: "今日の小さな一歩（5分）：最初のフレーズを、一息で歌い切るつもりで吹いてみましょう。", genres: ["piano"], aliases: ["Andante cantabile Op.27", "ベーム アルプスの思い出"] },
     { title: "ロンド・アレグロ Op.28（『アルプスの思い出』より）", composer: "テオバルト・ベーム", kana: "ろんどあれぐろ", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_rondo_allegro_op28_page.html", step: "今日の小さな一歩（5分）：主題のリズムを、足踏みしながら口ずさんでみましょう。", genres: ["piano"], aliases: ["Rondo allegro Op.28", "ベーム ロンド"] },
     { title: "亡き王女のためのパヴァーヌ", composer: "モーリス・ラヴェル", kana: "なきおうじょのためのぱゔぁーぬ", era: "impressionist", eraLabel: "近代", link: "works/ravel_pavane_page.html", step: "今日の小さな一歩（5分）：冒頭の旋律を、弱音でゆっくり歌うように5分。", genres: ["piano", "orchestra"], aliases: ["ラヴェル パヴァーヌ", "Pavane pour une infante défunte", "Ravel Pavane"] },
+    { title: "『魔弾の射手』による幻想曲（ファンタジー）", composer: "ポール・タファネル", kana: "まだんのしゃしゅによるげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/taffanel_freischutz_fantaisie_page.html", step: "今日の小さな一歩（5分）：冒頭の主題を、歌うようにゆっくり5分。", genres: ["piano"], aliases: ["タファネル 魔弾の射手", "Fantaisie sur le Freischütz", "Taffanel Freischutz"] },
+    { title: "バラード", composer: "フランク・マルタン", kana: "ばらーど", era: "modern", eraLabel: "20世紀", link: "works/martin_ballade_page.html", step: "今日の小さな一歩（5分）：冒頭の旋律を、弱音でゆっくり5分。", genres: ["piano"], aliases: ["マルタン バラード", "Ballade pour flûte et piano", "Frank Martin Ballade"] },
     { title: "アンダンテとスケルツォ", composer: "ルイ・ガンヌ", kana: "あんだんてとすけるつぉ", era: "impressionist", eraLabel: "近代", link: "works/ganne_andante_scherzo_page.html", step: "今日の小さな一歩（5分）：アンダンテの冒頭を、息を長く使ってゆっくり歌うように5分。", genres: ["piano"], aliases: ["ガンヌ アンダンテとスケルツォ", "Andante et Scherzo", "Ganne Andante"] },
   ],
   genres: [
