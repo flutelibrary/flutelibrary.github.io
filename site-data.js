@@ -54,8 +54,9 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "カミーユ・サン＝サーンス", nameEn: "Camille Saint-Saëns", kana: "さんさーんす", era: "impressionist", eraLabel: "近代", years: "1835–1921", link: "composers/saint_saens.html" },
     { name: "小倉大志", nameEn: "Taishi Ogura", kana: "おぐらたいし", era: "contemporary", eraLabel: "現代", years: "現代", link: "composers/ogura_taishi.html" },
     { name: "ジョルジュ・エネスコ", nameEn: "Georges Enesco", kana: "えねすこ", era: "impressionist", eraLabel: "近代", years: "1881–1955", link: "composers/enesco.html" },
-    { name: "久石譲", nameEn: "Joe Hisaishi", kana: "ひさいしじょう", era: "contemporary", eraLabel: "現代", years: "1950–", link: "composers/hisaishi_joe.html" }
-
+    { name: "久石譲", nameEn: "Joe Hisaishi", kana: "ひさいしじょう", era: "contemporary", eraLabel: "現代", years: "1950–", link: "composers/hisaishi_joe.html" },
+    { name: "モーリス・ラヴェル", nameEn: "Maurice Ravel", kana: "らゔぇる", era: "impressionist", eraLabel: "近代", years: "1875–1937", link: "composers/ravel.html" },
+    { name: "ルイ・ガンヌ", nameEn: "Louis Ganne", kana: "がんぬ", era: "impressionist", eraLabel: "近代", years: "1862–1923", link: "composers/ganne.html" },
   ],
   works: [
     { title: "星降る丘", composer: "小倉大志", kana: "ほしふるおか おぐらたいし", era: "contemporary", eraLabel: "現代", link: "works/ogura_hoshifuru_oka_page.html", step: "今日の小さな一歩（5分）：冒頭の主題を、息を長く使ってゆっくり5分。", genres: ["piano"], aliases: ["小倉大志 星降る丘", "星を掴みに出かけた音楽家たち", "上野星矢", "旭井翔一"] },
@@ -143,6 +144,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ドイツ民謡による変奏曲 Op.22", composer: "テオバルト・ベーム", kana: "どいつみんよう", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_german_air_op22_page.html", step: "今日の小さな一歩（5分）：主題の旋律を、誰かに語りかけるように吹いてみましょう。", genres: ["piano"], aliases: ["Du du liegst mir im Herzen Op.22", "ベーム ドイツ民謡"] },
     { title: "アンダンテ・カンタービレ Op.27（『アルプスの思い出』より）", composer: "テオバルト・ベーム", kana: "あんだんてかんたーびれ", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_andante_cantabile_op27_page.html", step: "今日の小さな一歩（5分）：最初のフレーズを、一息で歌い切るつもりで吹いてみましょう。", genres: ["piano"], aliases: ["Andante cantabile Op.27", "ベーム アルプスの思い出"] },
     { title: "ロンド・アレグロ Op.28（『アルプスの思い出』より）", composer: "テオバルト・ベーム", kana: "ろんどあれぐろ", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_rondo_allegro_op28_page.html", step: "今日の小さな一歩（5分）：主題のリズムを、足踏みしながら口ずさんでみましょう。", genres: ["piano"], aliases: ["Rondo allegro Op.28", "ベーム ロンド"] },
+    { title: "亡き王女のためのパヴァーヌ", composer: "モーリス・ラヴェル", kana: "なきおうじょのためのぱゔぁーぬ", era: "impressionist", eraLabel: "近代", link: "works/ravel_pavane_page.html", step: "今日の小さな一歩（5分）：冒頭の旋律を、弱音でゆっくり歌うように5分。", genres: ["piano", "orchestra"], aliases: ["ラヴェル パヴァーヌ", "Pavane pour une infante défunte", "Ravel Pavane"] },
+    { title: "アンダンテとスケルツォ", composer: "ルイ・ガンヌ", kana: "あんだんてとすけるつぉ", era: "impressionist", eraLabel: "近代", link: "works/ganne_andante_scherzo_page.html", step: "今日の小さな一歩（5分）：アンダンテの冒頭を、息を長く使ってゆっくり歌うように5分。", genres: ["piano"], aliases: ["ガンヌ アンダンテとスケルツォ", "Andante et Scherzo", "Ganne Andante"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
