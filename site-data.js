@@ -61,6 +61,8 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "フランソワ＝ジョゼフ・ゴセック", nameEn: "François-Joseph Gossec", kana: "ごせっく", era: "classical", eraLabel: "古典派", years: "1734–1829", link: "composers/gossec.html" },
     { name: "エドワード・エルガー", nameEn: "Edward Elgar", kana: "えるがー", era: "romantic", eraLabel: "ロマン派", years: "1857–1934", link: "composers/elgar.html" },
     { name: "アントニン・ドヴォルザーク", nameEn: "Antonín Dvořák", kana: "どゔぉるざーく どぼるざーく", era: "romantic", eraLabel: "ロマン派", years: "1841–1904", link: "composers/dvorak.html" },
+    { name: "フランツ・シューベルト", nameEn: "Franz Schubert", kana: "しゅーべると", era: "romantic", eraLabel: "ロマン派", years: "1797–1828", link: "composers/schubert.html" },
+    { name: "ロベルト・シューマン", nameEn: "Robert Schumann", kana: "しゅーまん", era: "romantic", eraLabel: "ロマン派", years: "1810–1856", link: "composers/schumann.html" },
   ],
   works: [
     { title: "星降る丘", composer: "小倉大志", kana: "ほしふるおか おぐらたいし", era: "contemporary", eraLabel: "現代", link: "works/ogura_hoshifuru_oka_page.html", difficulty: "中級〜上級", duration: "約5分30秒", durationMin: 6, step: "今日の小さな一歩（5分）：冒頭の主題を、息を長く使ってゆっくり5分。", genres: ["piano"], aliases: ["小倉大志 星降る丘", "星を掴みに出かけた音楽家たち", "上野星矢", "旭井翔一"], formation: ["piano"], venue: ["recital"], practice: ["音色", "息・ロングトーン", "表現・歌い方"] },
@@ -155,6 +157,9 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ガヴォット", composer: "フランソワ＝ジョゼフ・ゴセック", kana: "がゔぉっと ごせっく", era: "classical", eraLabel: "古典派", link: "works/gossec_gavotte_page.html", difficulty: "初級〜中級", duration: "約2〜3分", durationMin: 2.5, step: "今日の小さな一歩（5分）：冒頭の旋律を、ステップを踏むつもりでゆっくり5分。", genres: ["piano"], aliases: ["ゴセック ガヴォット", "Gossec Gavotte", "ロジーヌ"], formation: ["piano"], venue: ["recital"], practice: ["タンギング", "リズム", "表現・歌い方"] },
     { title: "愛の挨拶 Op.12", composer: "エドワード・エルガー", kana: "あいのあいさつ えるがー", era: "romantic", eraLabel: "ロマン派", link: "works/elgar_salut_damour_op12_page.html", difficulty: "初級〜中級", duration: "約3分", durationMin: 3, step: "今日の小さな一歩（5分）：冒頭の旋律を、歌うつもりでゆっくり5分。", genres: ["piano"], aliases: ["エルガー 愛の挨拶", "Salut d'amour", "Elgar Salut"], formation: ["piano"], venue: ["recital"], practice: ["音色", "息・ロングトーン", "表現・歌い方"] },
     { title: "ユーモレスク Op.101-7", composer: "アントニン・ドヴォルザーク", kana: "ゆーもれすく どゔぉるざーく", era: "romantic", eraLabel: "ロマン派", link: "works/dvorak_humoresque_op101_no7_page.html", difficulty: "初級〜中級", duration: "約3分", durationMin: 3, step: "今日の小さな一歩（5分）：主題の旋律を、リズムを弾ませてゆっくり5分。", genres: ["piano"], aliases: ["ドヴォルザーク ユーモレスク", "ユモレスク", "Dvorak Humoresque"], formation: ["piano"], venue: ["recital"], practice: ["タンギング", "リズム", "音色", "表現・歌い方"] },
+    { title: "セレナーデ D957-4", composer: "フランツ・シューベルト", kana: "せれなーで しゅーべると", era: "romantic", eraLabel: "ロマン派", link: "works/schubert_serenade_d957_page.html", difficulty: "初級〜中級", duration: "約4分", durationMin: 4, step: "今日の小さな一歩（5分）：冒頭の旋律を、歌うようにゆっくり5分。", genres: ["piano"], aliases: ["シューベルト セレナーデ", "Ständchen D957"], formation: ["piano"], venue: ["recital"], practice: ["音色", "息・ロングトーン", "表現・歌い方"] },
+    { title: "春の歌 Op.62-6", composer: "フェリックス・メンデルスゾーン", kana: "はるのうた めんでるすぞーん", era: "romantic", eraLabel: "ロマン派", link: "works/mendelssohn_spring_song_op62_no6_page.html", difficulty: "初級〜中級", duration: "約3分", durationMin: 3, step: "今日の小さな一歩（5分）：冒頭の旋律を、軽やかにゆっくり5分。", genres: ["piano"], aliases: ["メンデルスゾーン 春の歌", "Frühlingslied Op.62"], formation: ["piano"], venue: ["recital"], practice: ["タンギング", "音色", "表現・歌い方"] },
+    { title: "トロイメライ Op.15-7", composer: "ロベルト・シューマン", kana: "とろいめらい しゅーまん", era: "romantic", eraLabel: "ロマン派", link: "works/schumann_traumerei_op15_no7_page.html", difficulty: "初級〜中級", duration: "約3分", durationMin: 3, step: "今日の小さな一歩（5分）：冒頭の旋律を、一息で歌うつもりでゆっくり5分。", genres: ["piano"], aliases: ["シューマン トロイメライ", "Träumerei Op.15"], formation: ["piano"], venue: ["recital"], practice: ["音色", "息・ロングトーン", "表現・歌い方"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
@@ -172,6 +177,6 @@ window.FLUTE_LIBRARY_DATA = {
     { id: "romantic", label: "ロマン派", description: "歌うような旋律と豊かな表現" },
     { id: "impressionist", label: "近代", description: "ドビュッシーに代表される色彩の音楽" },
     { id: "modern", label: "20世紀", description: "近代フルート奏法の確立期" },
-    { id: "contemporary", label: "現代", description: "今を生きる作曲家の作品" }
+    { id: "contemporary", label: "現代", description: "今を生きる作曲家の作品" },
   ]
 };
