@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script>(function(){try{var saved=localStorage.getItem('flute-library-theme');var theme=(saved==='dark'||saved==='light')?saved:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',theme);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ゲオルク・フィリップ・テレマン | Flute Library</title>
@@ -163,7 +164,7 @@ a:hover {
 }
 </style>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261226c">
+  <link rel="stylesheet" href="../style.css?v=20261231a">
 <meta name="google-adsense-account" content="ca-pub-9267649184301504">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WZMH5DD7"></script>
 <script>
@@ -176,6 +177,7 @@ a:hover {
 <meta name="theme-color" content="#F2F4F3">
 </head>
 <body class="theme-baroque">
+<div class="theme-toolbar"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="ダークモードと通常モードを切り替える" aria-pressed="false">🌙 ダーク</button></div>
   <header><h1>ゲオルク・フィリップ・テレマン</h1><p>Georg Philipp Telemann / 作曲家</p></header>
   <div class="container">
 <figure class="composer-portrait"><img src="../images/telemann.jpg" alt="ゲオルク・フィリップ・テレマン" loading="lazy"><figcaption>ゲオルク・フィリップ・テレマン</figcaption></figure>
@@ -188,5 +190,6 @@ a:hover {
 <div class="motivation-box"><p class="motivation-title">♪ 練習したくなるポイント</p><p>テレマンは「楽しんで書いた」ことが伝わってくる作曲家。二重奏ソナタは、対位法の勉強なのに遊びみたいに楽しいんです。</p><p class="motivation-step"><strong>今日の小さな一歩（5分）：</strong>二重奏ソナタの第1楽章を、録音に合わせて片パートだけ吹いてみましょう。</p></div><nav class="dictionary-nav" aria-label="関連ページ"><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../works/song_list_page.html">曲から探す</a><a href="../index.html">トップ</a></nav>
 </div>
 <footer style="text-align: center; padding: 20px; color: #999; font-size: 0.85rem; margin-top: 40px;"><p>&copy; 2025-2026 Flute Library</p></footer>
+<script>(function(){var btn=document.getElementById('theme-toggle');if(!btn)return;function render(){var dark=document.documentElement.getAttribute('data-theme')==='dark';btn.textContent=dark?'☀️ 通常':'🌙 ダーク';btn.setAttribute('aria-pressed',dark?'true':'false');var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute('content',dark?'#0d2b2e':'#F2F4F3');}btn.addEventListener('click',function(){var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('flute-library-theme',next);}catch(e){}render();});render();})();</script>
 </body>
 </html>

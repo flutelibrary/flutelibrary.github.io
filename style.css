@@ -2107,3 +2107,139 @@ body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(3, 1fr)
 @media (max-width: 640px) {
     body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
 }
+
+/* ===== ダークモード（通常モードの見た目は変えません） ===== */
+html{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark;background:#0d2b2e}
+.theme-toolbar{max-width:1080px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:flex-end;position:relative;z-index:20;box-sizing:border-box}
+.theme-toggle{appearance:none;border:1.5px solid #c9a86a;background:rgba(255,253,247,.94);color:#2f5a5e;border-radius:999px;padding:9px 18px;min-height:44px;font:700 15px 'M PLUS Rounded 1c','Quicksand','Hiragino Sans',sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(70,110,110,.18);transition:transform .15s ease,background .2s ease,color .2s ease}
+.theme-toggle:hover{transform:translateY(-1px)}
+.theme-toggle:focus-visible{outline:3px solid rgba(201,168,106,.55);outline-offset:2px}
+/* トップのアクセスカウンター（右上）と重ならないよう、ボタン側に余白を取る */
+body.home-page .theme-toolbar{padding-right:190px}
+
+/* 深い青緑の背景・生成り文字・金色の縁 */
+html[data-theme="dark"] body{background:linear-gradient(180deg,#0d2b2e,#123a3a 45%,#0f2f33)!important;background-attachment:fixed;color:#f3ead2!important}
+html[data-theme="dark"] .theme-toggle{background:rgba(18,58,58,.92);color:#f3ead2;border-color:#d4af6e;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+html[data-theme="dark"] body:not(.home-page) header,html[data-theme="dark"] body .baroque-header{background:linear-gradient(135deg,rgba(18,58,58,.96),rgba(35,84,80,.94) 55%,rgba(58,47,32,.92))!important;border-bottom:3px solid #d4af6e!important;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+html[data-theme="dark"] body header::before,html[data-theme="dark"] body header::after{color:#e3c27f!important;opacity:.45}
+html[data-theme="dark"] body:not(.home-page) header h1,html[data-theme="dark"] body:not(.home-page) h1{color:#fbf4df!important;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+html[data-theme="dark"] body:not(.home-page) header p,html[data-theme="dark"] body:not(.home-page) .subtitle{color:#e8d9ae!important}
+html[data-theme="dark"] body .genre-hint{background:rgba(18,52,54,.92)!important;border-color:#d9a7b8!important;color:#f2c9d4!important}
+
+/* 本文カードは少し明るめの青緑で浮き上がらせる */
+html[data-theme="dark"] body .container,html[data-theme="dark"] body .baroque-container,html[data-theme="dark"] body .list,html[data-theme="dark"] body .controls,html[data-theme="dark"] body .genre-list{background:linear-gradient(180deg,rgba(30,76,76,.97),rgba(22,60,62,.97))!important;border:1px solid rgba(227,194,127,.55)!important;box-shadow:0 18px 45px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,248,220,.14)!important;color:#f3ead2}
+html[data-theme="dark"] body p,html[data-theme="dark"] body li,html[data-theme="dark"] body dd,html[data-theme="dark"] body td,html[data-theme="dark"] body span{color:inherit}
+html[data-theme="dark"] body h2,html[data-theme="dark"] body .baroque-h2{color:#fbf4df!important;border-left-color:#d4af6e!important}
+html[data-theme="dark"] body h2::before{background:#e3c27f!important}
+html[data-theme="dark"] body h3,html[data-theme="dark"] body .baroque-h3{color:#e8d9ae!important;border-bottom-color:rgba(227,194,127,.45)!important}
+html[data-theme="dark"] body strong{color:#fff8e6}
+html[data-theme="dark"] body a{color:#a8d8ce!important;border-bottom-color:rgba(212,175,110,.65)!important}
+html[data-theme="dark"] body a:hover{color:#f0d99a!important;border-bottom-color:#e3c27f!important}
+
+/* 基本情報・目次 */
+html[data-theme="dark"] body .dictionary-info,html[data-theme="dark"] body .dictionary-toc{background:linear-gradient(180deg,#3d7f7a,#2a6663)!important;border:1.5px solid #e3c27f!important;box-shadow:0 12px 28px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,248,220,.3);color:#fff8e6}
+html[data-theme="dark"] body .dictionary-info-title,html[data-theme="dark"] body .dictionary-toc-title{color:#fffaf0!important;border-left-color:#e3c27f!important}
+html[data-theme="dark"] body .dictionary-info-title::before,html[data-theme="dark"] body .dictionary-toc-title::before{background:#e3c27f!important}
+html[data-theme="dark"] body .dictionary-info dt{color:#f0d99a!important}
+html[data-theme="dark"] body .dictionary-info dd{color:#fff8e6!important}
+html[data-theme="dark"] body .dictionary-info a{color:#d9f2e8!important}
+html[data-theme="dark"] body .dictionary-toc li,html[data-theme="dark"] body .dictionary-toc a{color:#fff8e6!important}
+html[data-theme="dark"] body .dictionary-toc a{border-bottom-color:transparent!important}
+html[data-theme="dark"] body .dictionary-toc a:hover{color:#f0d99a!important;text-decoration:underline}
+
+/* 参考音源：サムネイルは暗くしすぎない */
+html[data-theme="dark"] body .yt-embed{border:1.5px solid rgba(227,194,127,.65);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+html[data-theme="dark"] body .yt-embed img{opacity:1;filter:brightness(1.05) saturate(1.03)}
+html[data-theme="dark"] body .yt-caption{color:#e6ddc4!important;opacity:.92}
+
+/* 箱もの全般 */
+html[data-theme="dark"] body .spice-box,html[data-theme="dark"] body .baroque-spice-box,html[data-theme="dark"] body .flavor-box,html[data-theme="dark"] body .highlight-box,html[data-theme="dark"] body .info-box,html[data-theme="dark"] body .study-box,html[data-theme="dark"] body .info-block,html[data-theme="dark"] body .profile-box,html[data-theme="dark"] body .practice-box{background:linear-gradient(135deg,rgba(45,102,99,.95),rgba(30,70,72,.95))!important;border-color:rgba(227,194,127,.45)!important;border-left-color:#d4af6e!important;box-shadow:0 10px 26px rgba(0,0,0,.3)!important;color:#f3ead2}
+html[data-theme="dark"] body .spice-box strong,html[data-theme="dark"] body .info-box strong,html[data-theme="dark"] body .practice-box strong{color:#fbf4df!important}
+
+/* モチベーション */
+html[data-theme="dark"] body .motivation-box{background:linear-gradient(135deg,rgba(58,42,52,.96),rgba(30,70,72,.96))!important;border:2px dashed #d9a7b8!important;color:#f7efda;box-shadow:0 10px 26px rgba(0,0,0,.32)}
+html[data-theme="dark"] body .motivation-title{color:#f2c9d4!important}
+html[data-theme="dark"] body .motivation-step{background:rgba(18,52,54,.92)!important;border:1px solid rgba(217,167,184,.4);color:#f7efda}
+
+/* 楽譜カード：少し明るめ、表紙画像は明るく */
+html[data-theme="dark"] body .score-affiliate-card,html[data-theme="dark"] body .score-card{background:linear-gradient(180deg,#3d7f7a,#2a6663)!important;border:1.5px solid #e3c27f!important;border-radius:16px;box-shadow:0 12px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,248,220,.32)!important;color:#fff8e6!important}
+html[data-theme="dark"] body .score-card{padding:6px 16px}
+html[data-theme="dark"] body .score-affiliate-card:hover{box-shadow:0 16px 34px rgba(0,0,0,.45)!important}
+html[data-theme="dark"] body .score-affiliate-name{color:#fffaf0!important}
+html[data-theme="dark"] body .score-affiliate-card img{background:#f7efda;filter:brightness(1.1) saturate(1.04);box-shadow:0 4px 14px rgba(0,0,0,.28)}
+html[data-theme="dark"] body .score-affiliate-btn{background:#c62828!important;color:#fff!important;border-bottom:none!important}
+html[data-theme="dark"] body .score-affiliate-note{color:#d8e4dc!important}
+html[data-theme="dark"] body .score-card a{color:#d9f2e8!important}
+
+/* 画像全般（肖像・表紙など）を暗くしすぎない。ロゴの乗算ブレンドは外す */
+html[data-theme="dark"] body img{filter:brightness(1.06) saturate(1.03)}
+html[data-theme="dark"] body .composer-portrait img,html[data-theme="dark"] body .image-wrapper img,html[data-theme="dark"] body .image-block img{background:#f7efda;box-shadow:0 10px 28px rgba(0,0,0,.4)!important}
+html[data-theme="dark"] body .composer-portrait figcaption{color:#d8e4dc!important;opacity:.9}
+html[data-theme="dark"] body.home-page .flute-icon,html[data-theme="dark"] body.home-page .composer-card-image{mix-blend-mode:normal}
+
+/* 表・タグ・関連ナビ・フッター（フッターのインライン色にも勝つよう !important） */
+html[data-theme="dark"] body th{background:linear-gradient(135deg,#2a6663,#1e4c4c)!important;color:#fbf4df!important;border-color:rgba(227,194,127,.4)!important}
+html[data-theme="dark"] body td{border-color:rgba(227,194,127,.28)!important;background:transparent!important}
+html[data-theme="dark"] body .year,html[data-theme="dark"] body .years,html[data-theme="dark"] body .era-tag,html[data-theme="dark"] body .tag{background:#2a6663!important;color:#f3ead2!important}
+html[data-theme="dark"] body .dictionary-nav a,html[data-theme="dark"] body .related-nav a{background:linear-gradient(180deg,#3d7f7a,#2a6663)!important;border:1.5px solid #e3c27f!important;color:#fff8e6!important;box-shadow:0 10px 24px rgba(0,0,0,.35)!important}
+html[data-theme="dark"] body .dictionary-nav a:hover,html[data-theme="dark"] body .related-nav a:hover{color:#f0d99a!important;border-color:#f0d99a!important}
+html[data-theme="dark"] body .back-link{border-top-color:rgba(227,194,127,.35)!important}
+html[data-theme="dark"] body .back-link a{background:linear-gradient(180deg,#3d7f7a,#2a6663)!important;border:1.5px solid #e3c27f!important;color:#fff8e6!important}
+html[data-theme="dark"] body footer{color:#d8e4dc!important}
+html[data-theme="dark"] body footer p{color:#d8e4dc!important}
+html[data-theme="dark"] body footer a{color:#e8d9ae!important}
+
+/* 入力欄・選択窓・分類ボタン */
+html[data-theme="dark"] body input,html[data-theme="dark"] body select,html[data-theme="dark"] body textarea{background:#0d2b2e!important;color:#f7efda!important;border-color:#7fb3aa!important}
+html[data-theme="dark"] body input::placeholder{color:rgba(243,234,210,.6)!important}
+html[data-theme="dark"] body select option{background:#143d3f;color:#f7efda}
+html[data-theme="dark"] body .gloss-cat-btn,html[data-theme="dark"] body .expr-cat-btn{background:#143d3f!important;color:#f2c9d4!important;border-color:#d9a7b8!important}
+html[data-theme="dark"] body .gloss-cat-btn.active,html[data-theme="dark"] body .expr-cat-btn.active{background:#3d7f7a!important;color:#fff8e6!important;border-color:#e3c27f!important}
+
+/* 一覧ページ */
+html[data-theme="dark"] body .composer-item,html[data-theme="dark"] body .song-item{color:#f3ead2!important;border-bottom-color:rgba(227,194,127,.28)!important}
+html[data-theme="dark"] body .composer-item:hover,html[data-theme="dark"] body .song-item:hover{background:linear-gradient(135deg,rgba(45,102,99,.95),rgba(30,70,72,.95))!important;border-left-color:#d4af6e!important;color:#fff8e6!important}
+html[data-theme="dark"] body .song-item strong{color:#fff8e6!important}
+html[data-theme="dark"] body .song-item span,html[data-theme="dark"] body .list-count,html[data-theme="dark"] body .list-meta{color:#d8e4dc!important}
+html[data-theme="dark"] body .genre-card-item{background:linear-gradient(180deg,#3d7f7a,#2a6663)!important;border-color:#e3c27f!important;color:#fff8e6!important;box-shadow:0 10px 24px rgba(0,0,0,.35)!important}
+html[data-theme="dark"] body .genre-card-item.is-selected{background:linear-gradient(180deg,#4a8f88,#35726e)!important;border-color:#f0d99a!important}
+
+/* トップページ */
+html[data-theme="dark"] body.home-page .hero{border-color:#d4af6e;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+html[data-theme="dark"] body.home-page .hero>img{filter:brightness(.82) saturate(1.05)}
+html[data-theme="dark"] body.home-page .hero::after{background:linear-gradient(90deg,rgba(8,34,36,.88),rgba(8,34,36,.58) 48%,rgba(8,34,36,.08) 72%)}
+html[data-theme="dark"] body.home-page .hero-text{color:#f7efda;text-shadow:0 2px 14px rgba(0,0,0,.75)}
+html[data-theme="dark"] body.home-page .hero-text h1{color:#fbf4df}
+html[data-theme="dark"] body.home-page .hero-text .subtitle{color:#e8d9ae}
+html[data-theme="dark"] body.home-page .hero-badge{background:rgba(18,52,54,.92)!important;color:#f0d99a!important;border-color:#d4af6e!important}
+html[data-theme="dark"] body.home-page .access-counter-fixed{color:rgba(216,228,220,.75)!important;background:transparent!important;border:none!important;box-shadow:none!important}
+html[data-theme="dark"] body.home-page .search-box-section{background:rgba(18,52,54,.92);border-color:rgba(212,175,110,.55);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+html[data-theme="dark"] body.home-page .section-title{color:#f3ead2;background:rgba(212,175,110,.16);border-color:rgba(212,175,110,.35)}
+html[data-theme="dark"] body.home-page .autocomplete-wrapper input{background:#0d2b2e;color:#f7efda;border-color:#7fb3aa}
+html[data-theme="dark"] body.home-page .autocomplete-wrapper input::placeholder{color:rgba(243,234,210,.6)}
+html[data-theme="dark"] body.home-page .suggestions-box{background:#143d3f!important;color:#f7efda;border:1px solid rgba(212,175,110,.45);box-shadow:0 14px 30px rgba(0,0,0,.4)}
+html[data-theme="dark"] body.home-page .suggestion-item{color:#f7efda}
+html[data-theme="dark"] body.home-page .suggestion-item:hover{background:#1b4c4c}
+html[data-theme="dark"] body.home-page .card{background:linear-gradient(180deg,#3d7f7a,#2a6663);border-color:#e3c27f;outline-color:rgba(227,194,127,.35);box-shadow:0 12px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,248,220,.35);color:#fff8e6}
+html[data-theme="dark"] body.home-page .card:hover{box-shadow:0 16px 34px rgba(0,0,0,.45)}
+html[data-theme="dark"] body.home-page .card h3{color:#fffaf0!important;text-shadow:0 1px 6px rgba(13,43,46,.45)}
+html[data-theme="dark"] body.home-page .card-description{color:#eef6e9!important}
+html[data-theme="dark"] body.home-page .composer-card-image{filter:brightness(1.12) saturate(1.05);background:#f7efda;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+html[data-theme="dark"] body.home-page .expression-card-art{background:linear-gradient(135deg,#2a6663,#4a3a4a);color:#f2c9d4}
+html[data-theme="dark"] body.home-page #today-song,html[data-theme="dark"] body.home-page section[aria-label="季節限定のお知らせ"]{background:linear-gradient(135deg,rgba(23,68,71,.96),rgba(58,42,52,.96))!important;border-color:#d9a7b8!important;color:#f7efda;box-shadow:0 8px 24px rgba(0,0,0,.4)!important}
+html[data-theme="dark"] body.home-page #today-song span,html[data-theme="dark"] body.home-page section[aria-label="季節限定のお知らせ"] span{background:#143d3f!important;color:#f2c9d4!important;border-color:#d9a7b8!important}
+html[data-theme="dark"] body.home-page #today-meta{color:#e3cdd4!important}
+html[data-theme="dark"] body.home-page #today-song button,html[data-theme="dark"] body.home-page section[aria-label="季節限定のお知らせ"] a{background:#143d3f!important;color:#f2c9d4!important;border-color:#d9a7b8!important}
+html[data-theme="dark"] body.home-page #today-link{background:#8a4a63!important;color:#fff8e6!important}
+html[data-theme="dark"] body.home-page .rakuten-widget{background:rgba(18,52,54,.92)!important;border:1px solid rgba(212,175,110,.5);color:#f3ead2}
+html[data-theme="dark"] body.home-page .rakuten-widget a{color:#f3ead2!important}
+
+@media(max-width:720px){
+  .theme-toolbar{padding:10px 10px 0}
+  .theme-toggle{padding:8px 15px;font-size:14px}
+  body.home-page .theme-toolbar{padding-right:155px}
+  html[data-theme="dark"] body.home-page .hero::after{background:linear-gradient(90deg,rgba(8,34,36,.82),rgba(8,34,36,.45) 62%,rgba(8,34,36,.12))}
+}
+html[data-theme="dark"] body tr:nth-child(even){background:rgba(255,248,220,.04)!important}
+html[data-theme="dark"] body .works-table a{color:#a8d8ce!important}
