@@ -71,10 +71,11 @@ body.home-page .rakuten-widget{background:rgba(255,253,247,.85);border:1px solid
  body.home-page .search-box-section{margin:16px 0 4px;padding:16px 14px}
 }
 @media(max-width:720px){body.home-page .access-counter-fixed{top:5px;right:7px;padding:1px 4px;font-size:.62rem}body.home-page .access-counter-fixed #access-counter{font-size:.62rem}}
+body.home-page .theme-toolbar-bottom{padding:10px 16px 20px}
+@media(max-width:720px){body.home-page .theme-toolbar-bottom{padding:8px 10px 18px}}
 </style>
 </head>
   <body class="home-page">
-<div class="theme-toolbar"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="ダークモードと通常モードを切り替える" aria-pressed="false">🌙 ダーク</button></div>
 
     <header>
       <p class="counter-minimal access-counter-fixed" role="status" aria-live="polite" aria-label="アクセス数">
@@ -303,6 +304,7 @@ show();})();
         <p><a href="about.html">運営者情報</a> ｜ <a href="privacy.html">プライバシーポリシー</a></p>
         <p>&copy; 2025-2026 Flute Library</p>
     </footer>
+<div class="theme-toolbar theme-toolbar-bottom"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="ダークモードと通常モードを切り替える" aria-pressed="false">🌙 ダーク</button></div>
 <script>(function(){var btn=document.getElementById('theme-toggle');if(!btn)return;function render(){var dark=document.documentElement.getAttribute('data-theme')==='dark';btn.textContent=dark?'☀️ 通常':'🌙 ダーク';btn.setAttribute('aria-pressed',dark?'true':'false');var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute('content',dark?'#0d2b2e':'#F2F4F3');}btn.addEventListener('click',function(){var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('flute-library-theme',next);}catch(e){}render();});render();})();</script>
 </body>
 
