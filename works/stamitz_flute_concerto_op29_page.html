@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script>(function(){try{var saved=localStorage.getItem('flute-library-theme');var theme=(saved==='dark'||saved==='light')?saved:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',theme);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>フルート協奏曲 ト長調 Op.29（カール・シュターミッツ） | Flute Library</title>
@@ -184,7 +185,7 @@
     .affiliate-wrap { max-width:900px; margin: 40px auto; padding: 0 20px; }
   </style>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261226c">
+  <link rel="stylesheet" href="../style.css?v=20261231a">
 <meta name="google-adsense-account" content="ca-pub-9267649184301504">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WZMH5DD7"></script>
 <script>
@@ -197,6 +198,7 @@
 <meta name="theme-color" content="#F2F4F3">
 </head>
 <body class="theme-venetian">
+<div class="theme-toolbar"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="ダークモードと通常モードを切り替える" aria-pressed="false">🌙 ダーク</button></div>
   <header><h1>フルート協奏曲 ト長調 Op.29</h1><p>カール・シュターミッツ『Flute Concerto in G major, Op. 29』</p></header>
   <div class="container">
 <section class="dictionary-info" aria-label="基本情報"><h2 class="dictionary-info-title">基本情報</h2><dl><div><dt>作品</dt><dd>フルート協奏曲 ト長調 Op.29</dd></div><div><dt>原題</dt><dd>Flute Concerto in G major, Op. 29</dd></div><div><dt>作曲者</dt><dd><a href="../composers/stamitz.html">カール・シュターミッツ</a></dd></div><div><dt>時代</dt><dd>古典派</dd></div><div><dt>編成・分類</dt><dd>フルート協奏曲（独奏フルートと管弦楽、ピアノ伴奏版あり）</dd></div><div><dt>演奏時間</dt><dd>約19分</dd></div><div><dt>難易度</dt><dd>中級〜上級</dd></div></dl></section>
@@ -218,4 +220,5 @@
 
 <nav class="dictionary-nav" aria-label="関連ページ"><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../works/song_list_page.html">曲から探す</a><a href="../index.html">トップ</a></nav>
 <footer style="text-align: center; padding: 20px; color: #999; font-size: 0.85rem; margin-top: 40px;"><p>&copy; 2025-2026 Flute Library</p></footer>
+<script>(function(){var btn=document.getElementById('theme-toggle');if(!btn)return;function render(){var dark=document.documentElement.getAttribute('data-theme')==='dark';btn.textContent=dark?'☀️ 通常':'🌙 ダーク';btn.setAttribute('aria-pressed',dark?'true':'false');var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute('content',dark?'#0d2b2e':'#F2F4F3');}btn.addEventListener('click',function(){var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('flute-library-theme',next);}catch(e){}render();});render();})();</script>
 </body></html>
