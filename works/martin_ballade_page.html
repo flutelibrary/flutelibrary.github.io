@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script>(function(){try{var saved=localStorage.getItem('flute-library-theme');var theme=(saved==='dark'||saved==='light')?saved:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',theme);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>バラード | Flute Library</title>
@@ -184,7 +185,7 @@
     .affiliate-wrap { max-width:900px; margin: 40px auto; padding: 0 20px; }
   </style>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261226c">
+  <link rel="stylesheet" href="../style.css?v=20261231a">
 <meta name="google-adsense-account" content="ca-pub-9267649184301504">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WZMH5DD7"></script>
 <script>
@@ -197,6 +198,7 @@
 <meta name="theme-color" content="#F2F4F3">
 </head>
 <body class="theme-baroque">
+<div class="theme-toolbar"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="ダークモードと通常モードを切り替える" aria-pressed="false">🌙 ダーク</button></div>
 <header><h1>バラード</h1><p>フランク・マルタン</p></header><div class="container">
 <section class="dictionary-info"><h2 class="dictionary-info-title">基本情報</h2><dl><div><dt>作品</dt><dd>バラード</dd></div><div><dt>原題</dt><dd>Ballade pour flûte et piano</dd></div><div><dt>作曲者</dt><dd><a href="../composers/martin_frank.html">フランク・マルタン</a></dd></div><div><dt>作曲年</dt><dd>1939年</dd></div><div><dt>時代</dt><dd>20世紀</dd></div><div><dt>編成・分類</dt><dd>フルートとピアノ（弦楽合奏とピアノ版もあり）</dd></div><div><dt>演奏時間</dt><dd>約8分</dd></div><div><dt>難易度</dt><dd>上級</dd></div></dl></section>
 <h2 id="section-1">参考音源</h2><div class="yt-embed" data-video="nt7nNJjR4u8" role="button" tabindex="0" aria-label="参考音源を再生"><img src="https://i.ytimg.com/vi/nt7nNJjR4u8/hqdefault.jpg" alt="参考音源のサムネイル" loading="lazy"><span class="yt-play"><span>▶</span></span></div><p class="yt-caption">カール＝ハインツ・シュッツの演奏例</p><script>document.querySelectorAll('.yt-embed').forEach(function(el){function play(){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+el.dataset.video+'?autoplay=1&rel=0" title="参考音源" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';}el.addEventListener('click',play);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});});</script>
@@ -213,4 +215,5 @@
 <h2 id="section-10">関連作品</h2><p>同じコンクール課題曲の流れでは、ジョリヴェ<a href="jolivet_chant_de_linos_page.html">《リノスの歌》</a>やデュティユー<a href="dutilleux_sonatine_page.html">《ソナチネ》</a>へつながります。</p>
 <h2 id="section-11">出典</h2><p>このページの内容は、<a href="https://imslp.org/wiki/Category:Martin,_Frank" target="_blank" rel="noopener">IMSLP（国際楽譜ライブラリー）のフランク・マルタンのページ</a>や、楽譜カードに掲載した楽譜・出版社の情報を参照してまとめました。</p>
 <nav class="dictionary-nav"><a href="../composers/martin_frank.html">フランク・マルタンのページ</a><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../works/song_list_page.html">曲から探す</a><a href="../index.html">トップ</a></nav></div>
-<footer style="text-align: center; padding: 20px; color: #999; font-size: 0.85rem; margin-top: 40px;"><p>&copy; 2025-2026 Flute Library</p></footer></body></html>
+<footer style="text-align: center; padding: 20px; color: #999; font-size: 0.85rem; margin-top: 40px;"><p>&copy; 2025-2026 Flute Library</p></footer><script>(function(){var btn=document.getElementById('theme-toggle');if(!btn)return;function render(){var dark=document.documentElement.getAttribute('data-theme')==='dark';btn.textContent=dark?'☀️ 通常':'🌙 ダーク';btn.setAttribute('aria-pressed',dark?'true':'false');var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute('content',dark?'#0d2b2e':'#F2F4F3');}btn.addEventListener('click',function(){var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('flute-library-theme',next);}catch(e){}render();});render();})();</script>
+</body></html>
