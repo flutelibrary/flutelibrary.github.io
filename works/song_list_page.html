@@ -175,7 +175,8 @@
   <select id="eraFilter" aria-label="時代から探す">
     <option value="all">作曲年代</option>
     <option value="baroque">バロック</option>
-    <option value="classical">古典派</option>
+    <option value="classical-early">古典派前期</option>
+    <option value="classical-late">古典派後期</option>
     <option value="romantic">ロマン派</option>
     <option value="impressionist">近代</option>
     <option value="modern">20世紀</option>
@@ -224,7 +225,7 @@
 <div class="list" id="songList"></div>
 
 
-<script src="../site-data.js?v=20270101a"></script>
+<script src="../site-data.js?v=20270101b"></script>
 <script>
 // 曲データは site-data.js で一元管理しています
 const songs = window.FLUTE_LIBRARY_DATA.works;
