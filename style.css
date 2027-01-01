@@ -2243,3 +2243,17 @@ html[data-theme="dark"] body.home-page .rakuten-widget a{color:#f3ead2!important
 }
 html[data-theme="dark"] body tr:nth-child(even){background:rgba(255,248,220,.04)!important}
 html[data-theme="dark"] body .works-table a{color:#a8d8ce!important}
+
+/* スマホで見出しが語の途中で折り返さないように（例: 知っておきたい！この曲の裏話） */
+@media (max-width: 640px) {
+    body:not(.home-page) h2,
+    body:not(.home-page) .baroque-h2,
+    body:not(.home-page) .section-title {
+        font-size: 1.3rem;
+        line-height: 1.45;
+        word-break: auto-phrase;
+        text-wrap: balance;
+        overflow-wrap: break-word;
+    }
+    body:not(.home-page) h2::before { margin-right: 8px; }
+}
