@@ -2257,3 +2257,14 @@ html[data-theme="dark"] body .works-table a{color:#a8d8ce!important}
     }
     body:not(.home-page) h2::before { margin-right: 8px; }
 }
+
+/* 特集：ジャズとクラシックの交差点 入口カード */
+.home-page .search-section .card-feature-jazz{grid-column:1/-1;display:flex;gap:16px;align-items:center;text-align:left;padding:20px 22px;color:#f7efda;background:linear-gradient(120deg,#123a52,#1d5c5c 65%,#3a2f20 135%);border:2px solid #c9a24b;border-radius:20px;text-decoration:none}
+.home-page .card-feature-jazz .feature-ico{flex:none;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8rem;background:rgba(212,175,110,.25);border:1.5px solid #e3c27f;color:#f0d99a}
+.home-page .card-feature-jazz h3{color:#fbf4df!important;font-size:1.15rem;margin:0 0 4px;text-align:left}
+.home-page .card-feature-jazz p{color:#e8d9ae;font-size:.9rem;margin:0;line-height:1.55}
+.home-page .card-feature-jazz .feature-go{margin-left:auto;flex:none;font-weight:800;color:#f0d99a}
+html[data-theme="dark"] body.home-page .search-section .card-feature-jazz{background:linear-gradient(120deg,#0a1f33,#123a3a 65%,#2a2114 135%);border-color:#d4af6e;color:#f7efda}
+html[data-theme="dark"] body.home-page .card-feature-jazz h3{color:#fbf4df!important}
+html[data-theme="dark"] body.home-page .card-feature-jazz p{color:#e8d9ae!important}
+@media (max-width:560px){.home-page .search-section .card-feature-jazz{flex-wrap:wrap}.home-page .card-feature-jazz .feature-go{margin-left:0}}
